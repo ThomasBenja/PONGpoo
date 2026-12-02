@@ -1,4 +1,4 @@
-namespace projPong
+namespace projPong.Classes
 {
     /// <summary>
     /// Fases pelas quais uma partida passa.
@@ -7,9 +7,9 @@ namespace projPong
     /// </summary>
     public enum EstadoPartida
     {
-        Aguardando,   
-        EmAndamento,   
-        Pausada,     
-        Finalizada     
+        Aguardando,
+        EmAndamento,
+        Pausada,
+        Finalizada
     }
 }

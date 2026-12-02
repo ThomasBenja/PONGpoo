@@ -1,4 +1,4 @@
-namespace projPong
+namespace projPong.Classes
 {
     internal static class Program
     {
